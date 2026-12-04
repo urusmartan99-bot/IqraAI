@@ -13,8 +13,12 @@ targets:
   IqraAI:
     type: application
     platform: iOS
-    sources:
-      - path: IqraAI
+        sources:
+      - path: .
+        excludes:
+          - .github
+          - README.md
+          - CONTENT_REVIEW_REQUIRED.md
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.iqraai.app
